@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee blog</title>
+</head>
+<body>
+    <form>
+        <h1>Coffee blog</h1>
+        <table>
+            <tr>
+                <th align="right">Название напитка</th>
+                <td><input type="text" name="title"></td>
+            </tr>
+            <tr>
+                <th align="right">Сорт кофе</th>
+                <td>
+                    <select name="sort">
+                        <option value="Арабика">Арабика</option>
+                        <option value="Робуста">Робуста</option>
+                        <option value="Либерика">Либерика</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <th align="right">Крепость обжарки</th>
+                <td>
+                    <label><input type="radio" name="strong" value="3"> Крепкая</label><br>
+                    <label><input type="radio" name="strong" value="2"> Средняя</label><br>
+                    <label><input type="radio" name="strong" value="1"> Легкая</label>
+                </td>
+            </tr>
+            <tr>
+                <th align="right">Изображение</th>
+                <td><input type="text" name="image"></td>
+            </tr>
+            <tr>
+                <th align="right">Стоимость напитка</th>
+                <td><input type="number" name="cost"></td>
+            </tr>
+            <tr>
+                <th align="right">Описание</th>
+                <td><textarea name="description" rows="4"></textarea></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Добавить напиток</button></td>
+            </tr>
+        </table>
+    </form>
+    <br>
+    <table id="table" border="1">
+        <tr>
+            <th>Изображение</th>
+            <th>Название</th>
+            <th>Сорт</th>
+            <th>Крепость обжарки</th>
+            <th>Стоимость</th>
+            <th>Описание</th>
+        </tr>
+    </table>
+    <script src="https://queen-leksa.github.io/111/script.js"></script>
+</body>
+</html>
